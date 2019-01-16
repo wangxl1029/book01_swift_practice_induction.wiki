@@ -1,4 +1,4 @@
-**TOC**
+**索引**
 
 + [My Overview](#my-overview)
 + [My Note](#my-note)
@@ -48,7 +48,6 @@ My Note
 -------
 ### 8.6 导航条(UINavigationBar)与导航条控制器(UINavigationController)
 
-P391
 
 
 #### My trouble shooting
@@ -97,4 +96,10 @@ class DetailViewController: UIViewController {
 
 #### 8.8.3
 
+Outer Link
+----------
+爱信息图床：<https://tu.aixinxi.net/>
 
+- \[mp4#01\]: <http://t1.aixinxi.net/o_1d1bi3t1jr7411vpvl96qd1fioa.mp4>
+- \[mp4#02\]: <http://t1.aixinxi.net/o_1d16dmj611fi5qou1902m7bljoc.mp4>
+- \[mp4#03\]: <http://t1.aixinxi.net/o_1d1bfv50vhl1m6ub15tp7mlff.mp4>
