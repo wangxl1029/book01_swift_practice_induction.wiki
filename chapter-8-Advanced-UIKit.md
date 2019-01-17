@@ -87,7 +87,7 @@ My Overview
 - 方案⑶ 主从(master/detail)视图方案
 
 其中，方案⑵和方案⑶本质是一回事儿。然后，把具体简单的UIKit控件放到标签页或从视图里，
-这样可以把书中代码尽量合到少数工程里去。先从方案⑴入手的实验路线如下：
+这样可以把书中代码尽量合到少数工程里去。先从方案⑴入手的实验路线如下表：
 
 步骤号 | 步骤 | 对应章节
 ------|-----|--------
@@ -96,7 +96,8 @@ step2 | master/detail app | 8.6.3 使用segue图形化导航设计
 step3 | tabbed app | 8.8.2 使用storyboard设计标签
 step4 | navigation app | 8.6.2 导航条实例
 step5 | table view | 8.4.2 表格控件简单示例
-      |            | 8.4.3 表格控件属性详解
+(ditto) | (ditto) | 8.4.3 表格控件属性详解
+(ditto) | (ditto) | 8.4.4 自定义单元格详解
 
 #### Step1 tabbed app2
 
