@@ -101,23 +101,71 @@ step5 | table view | 8.4.2 表格控件简单示例
 
 #### Step1 tabbed app2
 
-代码实现标签条和标签页：1) 了解基本逻辑；2) 了解表的应用。
+即，在Xcode中的app工程名为TabbedApp2。参考下表，
+
+branch | commit ID | implement
+-------|-----------|----------
+master | [**9957c1**][9957c1]c963b8764d4af599d41cc0e5b87f77dded | initial project
+master | [**842ea8**][842ea8]b7d8b72498b0d2e349334ebb6adcabdb87 | coding done
+
+[9957c1]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/9957c1c963b8764d4af599d41cc0e5b87f77dded "github:commit 9957c1的版本差分"
+[842ea8]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/842ea8b7d8b72498b0d2e349334ebb6adcabdb87 "github:commit 842ea8的版本差分"
+
+其中，
+- 代码**9957c1**是一个空的single view app工程。
+- 代码**842ea8**在代码**9957c1**基础上添加了**8.8.3小节**的完整代码。
+   * 代码实现了"公开课", "全栈课", "设置"三个标签的tabbed bar。
+   * 每个标签页别显示"公开课", "全栈课", "设置"的label。
+
+
 
 #### Step2 master/detail app
 
-代码实现标签页里表的代码稍复杂，转向用wizard生成master/detail视图。
+用iOS app面板上选的主从视图app生成的初始app工程，主视图上列表选项是空的，要用手工添加新选项，
+或手工删除旧选项。新增的选项用时间命名的，点击进入从视图会在视图中央显示这个时间的label。
+
+
+branch | commit ID | implement
+-------|-----------|----------
+master | db7c3eecace68c3712d2bceade7fa79ff509e609 | initial project
+
 
 #### Step3 tabbed app
 
 主从视图里的主视图功能表由用户手动增减，与期待的可定制设想不符，转向尝试用wizard生成可定制的tabbed app。
+StoryBoard生成第三tab和tabbed view，实现预期的定制要求。
+
+branch | commit ID | implement
+-------|-----------|----------
+master | 2380421360cbf9562b9c41f794f7ac24efb7ff62 | initial project
+dev | 324323303cd218f2b5b3393c198e624a720e49f8 | add the 3rd view
+
 
 #### Step4 navigation app
 
-StoryBoard生成第三tab和tabbed view，实现预期的定制要求。功能页
+
+branch | commit ID | implement
+-------|-----------|----------
+dev | fc5c8cbe83f4c11174bf01514feaa15d38acde55 | initial project
+dev | 00fec1baa74e0ac6e91395cabfc569b9051621d4 | add nav controller
+dev | 48cce3b20434d7e58d2169fe351c863e6f59daff | the class of detail view
+dev | b56b04af77512f57f65b34279183bcff06e7b949 | add the code button
+dev | 9e0ab03747cdeecdbf217c2cb7e1fd3236d78da3 | clear control func
+dev | 5cc9a62889b28a2c5ff116c187de44eccdb6eff0 | load code func
+dev | d4a5d44f35fee309f3faf471af7d0b09f7b838ec | code all done
 
 #### Step5 table view
 
-代码实现导航条和导航控制器 
+branch | commit ID | implement
+-------|-----------|----------
+dev | 4a9bea690ba98e4ed007d6b4766cba42eda63007 | 3rd view controller
+dev | 4d7dc92a5749290b980787ab354025316cf442f2 | 8.4.2 all codes done
+dev | 8281aa190c9226239796a1b9e7d09c81b394ee3e | add bar item button
+dev | 2292f44ffe46eaa1e199e8143e48c8be232b5423 | 8.4.3 all codes done
+dev | a7a330912733b03c1da82f6673a15f6844eac2e8 | remove margin overhead
+dev | b8ebf7de04123b5bc5ea28cd17d500f091c3700a | heart and detail
+dev | 654bad6b99903c5b0c40b13117b1ca4d99625cba | subtitle, value1/2
+dev | 6f75e6e1288d0c4f10ff9a726681d27250e31391 | unify group clicked func
 
 ### 小贴士
 
