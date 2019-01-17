@@ -22,11 +22,11 @@
     + 8.3 工具条(UIToolBar) ——P331
     	- 8.3.1 工具条控件介绍 ——331
     	- 8.3.2 工具条控件操作实例 ——332
-    	- 8.3.3 自制小型浏览器 ——P333
+    	- 8.3.3 自制小型浏览器 ——P333 [代码](http://)
     + 8.4 表格(UITableView)——339
     	- 8.4.1 UITableView介绍 ——339
     	- 8.4.2 表格控件简单示例 ——P341
-    	- 8.4.3 表格控件属性详解 ——P344 代码
+    	- 8.4.3 表格控件属性详解 ——P344 [代码](http://)
         - 8.4.4 自定义单元格详解 ——P352 [代码](#)
     + 8.5 搜索条(UISearchBar)
     + 8.6 导航条(UINavigationBar)与导航条控制器(UINavigationController) ——P391
@@ -79,6 +79,45 @@ My Overview
 	- Commit ID: **6f75e6**e1288d0c4f10ff9a726681d27250e31391
 	- 实验设备：iPhone SE模拟器。
 
+### 实验路线
+
+思路是先找到一个可以像定制应用程序菜单一样制定功能入口的一个iOS的UI方案。预想的方案有
+- 方案⑴ 标签条/标签页方案
+- 方案⑵ 导航条/导航控制器方案
+- 方案⑶ 主从(master/detail)视图方案
+
+其中，方案⑵和方案⑶本质是一回事儿。然后，把具体简单的UIKit控件放到标签页或从视图里，
+这样可以把书中代码尽量合到少数工程里去。先从方案⑴入手的实验路线如下：
+
+步骤号 | 步骤 | 对应章节
+------|-----|--------
+step1 | tabbed app2 | 8.8.3 代码实现标签页
+step2 | master/detail app | 8.6.3 使用segue图形化导航设计
+step3 | tabbed app | 8.8.2 使用storyboard设计标签
+step4 | navigation app | 8.6.2 导航条实例
+step5 | table view | 8.4.2 表格控件简单示例
+      |            | 8.4.3 表格控件属性详解
+
+#### Step1 tabbed app2
+
+代码实现标签条和标签页：1) 了解基本逻辑；2) 了解表的应用。
+
+#### Step2 master/detail app
+
+代码实现标签页里表的代码稍复杂，转向用wizard生成master/detail视图。
+
+#### Step3 tabbed app
+
+主从视图里的主视图功能表由用户手动增减，与期待的可定制设想不符，转向尝试用wizard生成可定制的tabbed app。
+
+#### Step4 navigation app
+
+StoryBoard生成第三tab和tabbed view，实现预期的定制要求。功能页
+
+#### Step5 table view
+
+代码实现导航条和导航控制器 
+
 ### 小贴士
 
 1. 制作plist文件。
@@ -86,6 +125,57 @@ My Overview
 
 My Note
 -------
+
+### 8.4 表格(UITableView)
+
+### 8.4.1 UITableView
+
+### 8.4.2 表格控件简单示例
+
+#### 8.4.3 表格控件属性详解
+
+##### 代码汇总
+
++ 代码1：a7a330912733b03c1da82f6673a15f6844eac2e8
+	- **New feature**: tabbed app, 
+		* 1) 删除first view里的原有的全部控件（两个label），添加一个tool bar和它上面的两个button item。
+		* 2) 按工具栏上的plain button，以plain style显示控件表。按grouped button，以grouped style显示控件表。
++ 代码2：2292f44ffe46eaa1e199e8143e48c8be232b5423
+	- **Code example**: 8.4.3小节完整代码。补全clicked函数注释和copy did receive memory warning函数。
+
+
+
+
+#### 8.4.4 自定义单元格详解
+
+如下代码汇总小结里的代码
+
+##### 代码汇总
+
++ **代码1**：**a7a330**912733b03c1da82f6673a15f6844eac2e8
+	- **Refactor**: 去掉the first view工具栏顶部的空白，让界面效果更佳。
++ **代码2**：**b8ebf7**de04123b5bc5ea28cd17d500f091c3700a[/TabbedApp/TabbedApp/FirstViewController.swift](#b8ebf7)
+	- **Refactor**: 小节8.4.4【自定义单元格详解】里的上一节代码改造代码，即，普通控件添加心形图标和高级控件添加detail text。
++ **代码3**：**654bad**6b99903c5b0c40b13117b1ca4d99625cba
+	- **New feature**: demo the value1 and value2 cell style of UITableView on the section 8.4.4.
++ **代码4**：**6f75e6**e1288d0c4f10ff9a726681d27250e31391
+	- **Refactor**: 8.4.4小节 合并grouped, value1, value2的action方法。
+
+[b8ebf7]: https://github.com/wangxl1029/book01_swift_practice_induction/blob/b8ebf7de04123b5bc5ea28cd17d500f091c3700a/TabbedApp/TabbedApp/FirstViewController.swift
+
+##### 注意
+
+参见**代码汇总**>**代码2**，在原书P354，有如下说明。
+
+> 可以看到，在普通控件的分组上，我们增加了一个心形图片，而在高级控件分组上，我们显示出了详细的说明。
+> 为什么需要单独生成`UITableCell`呢？这就要从`UITableViewCell.CellStyle`说起。
+> 默认的`UITableViewCell.CellStyle`是`UITableViewCell.CellStyle.default`，
+> 没有详情标签，如果这个时候直接改的内容。会出现"fatal error: Can't unwap Optional.None"错误。
+> 所以我们要重新初始化`UITableViewCell`，修改`UITableViewCell.CellStyle`为其它的值，
+> 这里我们写成`UITableViewCell.CellStyle.subtitle`。
+
+
+
 ### 8.6 导航条(UINavigationBar)与导航条控制器(UINavigationController)
 
 
@@ -134,44 +224,4 @@ class DetailViewController: UIViewController {
 
 
 
-#### 8.8.3 表格控件属性详解
-
-##### 代码汇总
-
-+ 代码1：a7a330912733b03c1da82f6673a15f6844eac2e8
-	- **New feature**: tabbed app, 
-		* 1) 删除first view里的原有的全部控件（两个label），添加一个tool bar和它上面的两个button item。
-		* 2) 按工具栏上的plain button，以plain style显示控件表。按grouped button，以grouped style显示控件表。
-+ 代码2：2292f44ffe46eaa1e199e8143e48c8be232b5423
-	- **Code example**: 8.4.3小节完整代码。补全clicked函数注释和copy did receive memory warning函数。
-
-
-#### 8.4.4 自定义单元格详解
-
-如下代码汇总小结里的代码
-
-##### 代码汇总
-
-+ **代码1**：**a7a330**912733b03c1da82f6673a15f6844eac2e8
-	- **Refactor**: 去掉the first view工具栏顶部的空白，让界面效果更佳。
-+ **代码2**：**b8ebf7**de04123b5bc5ea28cd17d500f091c3700a[/TabbedApp/TabbedApp/FirstViewController.swift](#b8ebf7)
-	- **Refactor**: 小节8.4.4【自定义单元格详解】里的上一节代码改造代码，即，普通控件添加心形图标和高级控件添加detail text。
-+ **代码3**：**654bad**6b99903c5b0c40b13117b1ca4d99625cba
-	- **New feature**: demo the value1 and value2 cell style of UITableView on the section 8.4.4.
-+ **代码4**：**6f75e6**e1288d0c4f10ff9a726681d27250e31391
-	- **Refactor**: 8.4.4小节 合并grouped, value1, value2的action方法。
-
-[b8ebf7]: https://github.com/wangxl1029/book01_swift_practice_induction/blob/b8ebf7de04123b5bc5ea28cd17d500f091c3700a/TabbedApp/TabbedApp/FirstViewController.swift
-
-##### 注意
-
-参见**代码汇总**>**代码2**，在原书P354，有如下说明。
-
-> 可以看到，在普通控件的分组上，我们增加了一个心形图片，而在高级控件分组上，我们显示出了详细的说明。
-> 为什么需要单独生成`UITableCell`呢？这就要从`UITableViewCell.CellStyle`说起。
-> 默认的`UITableViewCell.CellStyle`是`UITableViewCell.CellStyle.default`，
-> 没有详情标签，如果这个时候直接改的内容。会出现"fatal error: Can't unwap Optional.None"错误。
-> 所以我们要重新初始化`UITableViewCell`，修改`UITableViewCell.CellStyle`为其它的值，
-> 这里我们写成`UITableViewCell.CellStyle.subtitle`。
-
-
+#### 8.8.3 代码实现标签页
