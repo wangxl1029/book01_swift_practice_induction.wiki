@@ -22,6 +22,10 @@
     	- 8.4.1 UITableView介绍 ——339
     	- 8.4.2 表格控件简单示例 ——P341
     	- 8.4.3
+        - 8.4.4 自定义单元格详解 ——P352
+        	* 代码1:
+        	* 代码2:
+        	* 代码3：
     + 8.5
     + 8.6 导航条(UINavigationBar)与导航条控制器(UINavigationController)
         - 8.6.1 导航介绍
@@ -41,8 +45,37 @@ My Overview
 -----------
 此章是本书的学习重点。
 
-### 代码汇总
++ 标签页(tabbed view)标签条(tabbed bar)：二者结合通常是app的root视图组织形式。
++ 导航条(navigation bar)和导航控制器(navigation controller)：通常是嵌入在标签页里有若干选项，点击选项可进入具体的子页面。主要用在手机上。
++ 表格：这个用处最多，以下是几个典型的应用场景。
+	- 用导于导航页面的选项。
+	- 用于详细页面的结果列表。
+	- 还可以定制成为气泡式的聊天窗口。
 
+### 视频演示
+
+以下demo视频托管在[爱信息图床](https://tu.aixinxi.net/)：<https://tu.aixinxi.net/>
+
++ \[mp4#01\]: <http://t1.aixinxi.net/o_1d1bi3t1jr7411vpvl96qd1fioa.mp4>
+	- **8.6.2 导航条**演示：进入detail view的页面迁移出现==卡顿现象==。
+	- Commit ID: **48cce3**b20434d7e58d2169fe351c863e6f59daff
+	- 实验设备：iPhone SE真机。
++ \[mp4#02\]: <http://t1.aixinxi.net/o_1d16dmj611fi5qou1902m7bljoc.mp4>
+	- **8.6.2 导航条**演示：设置了background color后，进入detail view的页面迁移卡顿现象消失。
+		* Master view: 由UITableView实现。
+		* Detail view: 此视图里没有添加任何控件，但在它的navigation bar上添加了右侧的代码Button。
+	- Commit ID: **b56b04**af77512f57f65b34279183bcff06e7b949
+	- 实验设备：iPhone SE模拟器。
++ \[mp4#03\]: <http://t1.aixinxi.net/o_1d1bfv50vhl1m6ub15tp7mlff.mp4>
+	- **8.4.4 自定义单元格详解**演示：借用标签页展示了，
+		* 单元格开头添加心形图片。
+		* *平坦(plain)*表格和*分组(grouped)*表格。
+	- Commit ID: **b8ebf7**de04123b5bc5ea28cd17d500f091c3700a
+	- 实验设备：iPhone SE模拟器。
++ \[mp4#04\]: <http://t1.aixinxi.net/o_1d1d07kguqvvoih841j7eck5a.mp4>
+	- **8.4.4 自定义单元格详解**演示：展示了单元格的value1和value2的style。
+	- Commit ID: **6f75e6**e1288d0c4f10ff9a726681d27250e31391
+	- 实验设备：iPhone SE模拟器。
 
 My Note
 -------
@@ -96,10 +129,19 @@ class DetailViewController: UIViewController {
 
 #### 8.8.3
 
-Outer Link
-----------
-爱信息图床：<https://tu.aixinxi.net/>
+#### 8.4.4 自定义单元格详解
 
-- \[mp4#01\]: <http://t1.aixinxi.net/o_1d1bi3t1jr7411vpvl96qd1fioa.mp4>
-- \[mp4#02\]: <http://t1.aixinxi.net/o_1d16dmj611fi5qou1902m7bljoc.mp4>
-- \[mp4#03\]: <http://t1.aixinxi.net/o_1d1bfv50vhl1m6ub15tp7mlff.mp4>
+##### 代码汇总
+
++ **代码1**：**a7a330**912733b03c1da82f6673a15f6844eac2e8
+	- **Refactor**: 去掉the first view工具栏顶部的空白，让界面效果更佳。
++ **代码2**：**b8ebf7**de04123b5bc5ea28cd17d500f091c3700a
+	- **Refactor**: 小节8.4.4【自定义单元格详解】里的上一节代码改造代码，即，普通控件添加心形图标和高级控件添加detail text。
++ **代码3**：**654bad**6b99903c5b0c40b13117b1ca4d99625cba
+	- **New feature**: demo the value1 and value2 cell style of UITableView on the section 8.4.4.
++ **代码4**：**6f75e6**e1288d0c4f10ff9a726681d27250e31391
+	- **Refactor**: 8.4.4小节 合并grouped, value1, value2的action方法。
+
+
+
+
