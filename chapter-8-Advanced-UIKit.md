@@ -57,7 +57,7 @@ My Overview
 以下demo视频托管在[爱信息图床](https://tu.aixinxi.net/)：<https://tu.aixinxi.net/>
 
 + \[mp4#01\]: <http://t1.aixinxi.net/o_1d1bi3t1jr7411vpvl96qd1fioa.mp4>
-	- **8.6.2 导航条**演示：进入detail view的页面迁移出现++卡顿现象++。
+	- **8.6.2 导航条**演示：进入detail view的页面迁移出现卡顿现象。
 	- Commit ID: **48cce3**b20434d7e58d2169fe351c863e6f59daff
 	- 实验设备：iPhone SE真机。
 + \[mp4#02\]: <http://t1.aixinxi.net/o_1d16dmj611fi5qou1902m7bljoc.mp4>
@@ -69,7 +69,7 @@ My Overview
 + \[mp4#03\]: <http://t1.aixinxi.net/o_1d1bfv50vhl1m6ub15tp7mlff.mp4>
 	- **8.4.4 自定义单元格详解**演示：借用标签页展示了，
 		* 单元格开头添加心形图片。
-		* ++平坦(plain)++表格和++分组(grouped)++表格。
+		* 平坦(plain)表格和分组(grouped)表格。
 	- Commit ID: **b8ebf7**de04123b5bc5ea28cd17d500f091c3700a
 	- 实验设备：iPhone SE模拟器。
 + \[mp4#04\]: <http://t1.aixinxi.net/o_1d1d07kguqvvoih841j7eck5a.mp4>
@@ -147,6 +147,15 @@ class DetailViewController: UIViewController {
 + **代码4**：**6f75e6**e1288d0c4f10ff9a726681d27250e31391
 	- **Refactor**: 8.4.4小节 合并grouped, value1, value2的action方法。
 
+##### 注意
 
+参见**代码汇总**>**代码2**，在原书P354，有如下说明。
+
+> 可以看到，在普通控件的分组上，我们增加了一个心形图片，而在高级控件分组上，我们显示出了详细的说明。
+> 为什么需要单独生成`UITableCell`呢？这就要从`UITableViewCell.CellStyle`说起。
+> 默认的`UITableViewCell.CellStyle`是`UITableViewCell.CellStyle.default`，
+> 没有详情标签，如果这个时候直接改的内容。会出现"fatal error: Can't unwap Optional.None"错误。
+> 所以我们要重新初始化`UITableViewCell`，修改`UITableViewCell.CellStyle`为其它的值，
+> 这里我们写成`UITableViewCell.CellStyle.subtitle`。
 
 
