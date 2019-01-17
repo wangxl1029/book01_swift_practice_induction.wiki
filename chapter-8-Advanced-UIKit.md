@@ -17,21 +17,23 @@
         - 8.1.3 UIDatePicker倒计时显示**实例**
     + 8.2 网页控件(UIWebView) ——P323
     	- 8.2.1 UIWebView控件详解 ——P323
-    + 8.3
+    	- 8.2.2 UIWebView控件基本实例 ——P325
+    	- 8.2.3 UIWebView浏览器实例 ——P328
+    + 8.3 工具条(UIToolBar) ——P331
+    	- 8.3.1 工具条控件介绍 ——331
+    	- 8.3.2 工具条控件操作实例 ——332
+    	- 8.3.3 自制小型浏览器 ——P333
     + 8.4 表格(UITableView)——339
     	- 8.4.1 UITableView介绍 ——339
     	- 8.4.2 表格控件简单示例 ——P341
-    	- 8.4.3
-        - 8.4.4 自定义单元格详解 ——P352
-        	* 代码1:
-        	* 代码2:
-        	* 代码3：
-    + 8.5
-    + 8.6 导航条(UINavigationBar)与导航条控制器(UINavigationController)
-        - 8.6.1 导航介绍
-        - 8.6.2 导航条[实例][8.6.2]
-        - 8.6.3 使用segue图形化导航设计
-    + 8.7
+    	- 8.4.3 表格控件属性详解 ——P344 代码
+        - 8.4.4 自定义单元格详解 ——P352 [代码](#)
+    + 8.5 搜索条(UISearchBar)
+    + 8.6 导航条(UINavigationBar)与导航条控制器(UINavigationController) ——P391
+        - 8.6.1 导航介绍 ——P391
+        - 8.6.2 导航条[实例][8.6.2] ——P391
+        - 8.6.3 使用segue图形化导航设计  ——P398
+    + 8.7 网格(UICollectionView)与风格控制器 ——P400
     + 8.8 标签条(UITabBar)与标签页控件器(UITabBarController) ——P408
         - 8.8.1 标签页介绍 ——P408
         - 8.8.2 使用storyboard设计标签 ——P408
@@ -132,20 +134,34 @@ class DetailViewController: UIViewController {
 
 
 
-#### 8.8.3
+#### 8.8.3 表格控件属性详解
+
+##### 代码汇总
+
++ 代码1：a7a330912733b03c1da82f6673a15f6844eac2e8
+	- **New feature**: tabbed app, 
+		* 1) 删除first view里的原有的全部控件（两个label），添加一个tool bar和它上面的两个button item。
+		* 2) 按工具栏上的plain button，以plain style显示控件表。按grouped button，以grouped style显示控件表。
++ 代码2：2292f44ffe46eaa1e199e8143e48c8be232b5423
+	- **Code example**: 8.4.3小节完整代码。补全clicked函数注释和copy did receive memory warning函数。
+
 
 #### 8.4.4 自定义单元格详解
+
+如下代码汇总小结里的代码
 
 ##### 代码汇总
 
 + **代码1**：**a7a330**912733b03c1da82f6673a15f6844eac2e8
 	- **Refactor**: 去掉the first view工具栏顶部的空白，让界面效果更佳。
-+ **代码2**：**b8ebf7**de04123b5bc5ea28cd17d500f091c3700a
++ **代码2**：**b8ebf7**de04123b5bc5ea28cd17d500f091c3700a[/TabbedApp/TabbedApp/FirstViewController.swift](#b8ebf7)
 	- **Refactor**: 小节8.4.4【自定义单元格详解】里的上一节代码改造代码，即，普通控件添加心形图标和高级控件添加detail text。
 + **代码3**：**654bad**6b99903c5b0c40b13117b1ca4d99625cba
 	- **New feature**: demo the value1 and value2 cell style of UITableView on the section 8.4.4.
 + **代码4**：**6f75e6**e1288d0c4f10ff9a726681d27250e31391
 	- **Refactor**: 8.4.4小节 合并grouped, value1, value2的action方法。
+
+[b8ebf7]: https://github.com/wangxl1029/book01_swift_practice_induction/blob/b8ebf7de04123b5bc5ea28cd17d500f091c3700a/TabbedApp/TabbedApp/FirstViewController.swift
 
 ##### 注意
 
