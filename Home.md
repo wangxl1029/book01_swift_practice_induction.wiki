@@ -73,6 +73,23 @@ January 16, 2019 4:06 PM 我验证了以下所有链接，遗憾的是没有一�
 	3. 其它小节的学习按个人的学习情况具体自行按排。 
 4. 第9章，2048游戏的项目实战。
 
+### 参考资料
+
+January 18, 2019 5:04 PM 在找气泡图片时发现了[航歌][hangger]这个网站，logo如下。
+
+[![hangge logo](http://www.hangge.com/blog/images/logo.png)][hangger]
+
+这个网站里有《Swift实战入门》书中重要的代码和图片资源，比如，小节8.4.4里的
+
+- Swift4: [给表格的单元格UITableViewCell添加图片，详细文本标签](http://www.hangge.com/blog/cache/detail_558.html)
+- Swift3: [自定义单元格实现微信聊天界面][hg559]，页面内附【代码工程压缩包】
+- Swift4: [给表格添加编辑功能（删除，插入）](http://www.hangge.com/blog/cache/detail_560.html)
+
+且这些代码比原书的代码更整齐、重点更突出，示例UI效果的截图也比原书更多更美观。
+重点推荐该站资源，还因为该站是国内站，比github的登录速度快太多。
+
+[hangger]: http://www.hangge.com/
+[hg559]: http://www.hangge.com/blog/cache/detail_559.html "航歌：【自定义单元格实现微信聊天界面】链接"
 
 校对
 ---
