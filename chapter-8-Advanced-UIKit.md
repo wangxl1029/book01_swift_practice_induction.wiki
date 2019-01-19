@@ -209,6 +209,11 @@ My Note
 
 #### 8.4.3 表格控件属性详解
 
+
+:link:[视频演示][o_1d1bfv]
+
+[o_1d1bfv]: http://t1.aixinxi.net/o_1d1bfv50vhl1m6ub15tp7mlff.mp4
+
 ##### 代码汇总
 
 + 代码1：a7a330912733b03c1da82f6673a15f6844eac2e8
@@ -227,11 +232,13 @@ My Note
 
 这个小节的代码分为以下3块：
 
-- 代码[**b8ebf7**][b8ebf7]：原书P353,P354，表项头添加:heart:形的图片icon。:link:[视频演示][o_1d1b]
-- 代码[**6f75e6**][6f75e6]：表项添加subtitle，并演示了以value1、value2的方式显示subtitle。:link:[视频演示][o_1d1b]
-- 代码[**924130**][924130]：原书P356~P369，完全自定义全新表项。表项效果为气泡消息，即，:speech_balloon:的样式。
+- 代码[**b8ebf7**][b8ebf7]：原书P353,P354，表项头添加:heart:形的图片icon。:link:[视频演示][o_1d1d07]
+- 代码[**6f75e6**][6f75e6]：表项添加subtitle，并演示了以value1、value2的方式显示subtitle。:link:[视频演示][o_1d1d07]
+- 代码[**924130**][924130]：原书P356~P369，完全自定义全新表项。表项效果为气泡消息，即，:speech_balloon:的样式。:link:[图片演示][o_1d1j8g]
 
-[o_1d1b]: http://t1.aixinxi.net/o_1d1bfv50vhl1m6ub15tp7mlff.mp4 "表项头带心形图标和subtitle等效果"
+[o_1d1d07]: http://t1.aixinxi.net/o_1d1d07kguqvvoih841j7eck5a.mp4 "表项头带心形图标和subtitle等效果"
+
+[o_1d1j8g]:http://t1.aixinxi.net/o_1d1j8gnk0mtv83u2vno1p8voa.png-j.jpg
 
 ##### 代码 b8ebf7
 
