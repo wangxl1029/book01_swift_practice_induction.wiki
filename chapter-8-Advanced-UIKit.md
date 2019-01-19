@@ -223,15 +223,19 @@ My Note
 
 #### 8.4.4 自定义单元格详解
 
-这个小结的内容分为3块：
 
-- 代码[**b8ebf7**][b8ebf7]：表项添加心形icon，即，在表项头加:heart:。
-- 代码[**6f75e6**][6f75e6]：表项添加subtitle，并演示了以value1、value2的方式显示subtitle。
-- 代码[**924130**][924130]：完全自定义全新表项，表项效果为气泡消息的样式。即，:speech_balloon:。
 
-##### 摘要
+这个小节的代码分为以下3块：
 
-参见**代码汇总**>**代码2**，在原书P354，有如下说明。
+- 代码[**b8ebf7**][b8ebf7]：原书P353,P354，表项头添加:heart:形的图片icon。:link:[视频演示][o_1d1b]
+- 代码[**6f75e6**][6f75e6]：表项添加subtitle，并演示了以value1、value2的方式显示subtitle。:link:[视频演示][o_1d1b]
+- 代码[**924130**][924130]：原书P356~P369，完全自定义全新表项。表项效果为气泡消息，即，:speech_balloon:的样式。
+
+[o_1d1b]: http://t1.aixinxi.net/o_1d1bfv50vhl1m6ub15tp7mlff.mp4 "表项头带心形图标和subtitle等效果"
+
+##### 代码 b8ebf7
+
+在原书P354，有如下的特别说明。
 
 > 可以看到，在普通控件的分组上，我们增加了一个心形图片，而在高级控件分组上，我们显示出了详细的说明。
 > 为什么需要单独生成`UITableCell`呢？这就要从`UITableViewCell.CellStyle`说起。
@@ -240,6 +244,9 @@ My Note
 > 所以我们要重新初始化`UITableViewCell`，修改`UITableViewCell.CellStyle`为其它的值，
 > 这里我们写成`UITableViewCell.CellStyle.subtitle`。
 
+##### 代码 6f75e6
+
+这段代码是我的个人实验，原书上是没有这段代码的。这段代码借用了tabbed app的second view。
 
 
 ### 8.6 导航条(UINavigationBar)与导航条控制器(UINavigationController)
