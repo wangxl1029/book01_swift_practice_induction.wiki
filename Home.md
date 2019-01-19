@@ -88,6 +88,8 @@ January 18, 2019 5:04 PM 在找气泡图片时发现了[航歌][hangger]这个�
 且这些代码比原书的代码更整齐、重点更突出，示例UI效果的截图也比原书更多更美观。
 重点推荐该站资源，还因为该站是国内站，比github的登录速度快太多。
 
+航歌Swift专题入口：<http://www.hangge.com/blog/cache/category_72_1.html>
+
 [hangger]: http://www.hangge.com/
 [hg559]: http://www.hangge.com/blog/cache/detail_559.html "航歌：【自定义单元格实现微信聊天界面】链接"
 

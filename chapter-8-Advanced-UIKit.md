@@ -146,26 +146,52 @@ dev | 324323303cd218f2b5b3393c198e624a720e49f8 | add the 3rd view
 
 branch | commit ID | implement
 -------|-----------|----------
-dev | fc5c8cbe83f4c11174bf01514feaa15d38acde55 | initial project
-dev | 00fec1baa74e0ac6e91395cabfc569b9051621d4 | add nav controller
-dev | 48cce3b20434d7e58d2169fe351c863e6f59daff | the class of detail view
-dev | b56b04af77512f57f65b34279183bcff06e7b949 | add the code button
-dev | 9e0ab03747cdeecdbf217c2cb7e1fd3236d78da3 | clear control func
-dev | 5cc9a62889b28a2c5ff116c187de44eccdb6eff0 | load code func
-dev | d4a5d44f35fee309f3faf471af7d0b09f7b838ec | code all done
+dev | [fc5c8c][fc5c8c]be83f4c11174bf01514feaa15d38acde55 | initial project
+dev | [00fec1][00fec1]baa74e0ac6e91395cabfc569b9051621d4 | add nav controller
+dev | [48cce3][48cce3]b20434d7e58d2169fe351c863e6f59daff | the class of detail view
+dev | [b56b04][b56b04]af77512f57f65b34279183bcff06e7b949 | add the code button
+dev | [9e0ab0][9e0ab0]3747cdeecdbf217c2cb7e1fd3236d78da3 | clear control func
+dev | [5cc9a6][5cc9a6]2889b28a2c5ff116c187de44eccdb6eff0 | load code func
+dev | [**d4a5d4**][d4a5d4]4f35fee309f3faf471af7d0b09f7b838ec | code all done
+
+[fc5c8c]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/fc5c8cbe83f4c11174bf01514feaa15d38acde55 "版本差分"
+[00fec1]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/00fec1baa74e0ac6e91395cabfc569b9051621d4 "版本差分"
+[48cce3]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/48cce3b20434d7e58d2169fe351c863e6f59daff "版本差分"
+[b56b04]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/b56b04af77512f57f65b34279183bcff06e7b949 "版本差分"
+[9e0ab0]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/9e0ab03747cdeecdbf217c2cb7e1fd3236d78da3 "版本差分"
+[5cc9a6]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/5cc9a62889b28a2c5ff116c187de44eccdb6eff0 "版本差分"
+[d4a5d4]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/d4a5d44f35fee309f3faf471af7d0b09f7b838ec "版本差分"
 
 #### Step5 table view
 
 branch | commit ID | implement
 -------|-----------|----------
-dev | 4a9bea690ba98e4ed007d6b4766cba42eda63007 | 3rd view controller
-dev | 4d7dc92a5749290b980787ab354025316cf442f2 | 8.4.2 all codes done
-dev | 8281aa190c9226239796a1b9e7d09c81b394ee3e | add bar item button
-dev | 2292f44ffe46eaa1e199e8143e48c8be232b5423 | 8.4.3 all codes done
-dev | a7a330912733b03c1da82f6673a15f6844eac2e8 | remove margin overhead
-dev | b8ebf7de04123b5bc5ea28cd17d500f091c3700a | heart and detail
-dev | 654bad6b99903c5b0c40b13117b1ca4d99625cba | subtitle, value1/2
-dev | 6f75e6e1288d0c4f10ff9a726681d27250e31391 | unify group clicked func
+dev | [4a9bea][4a9bea]690ba98e4ed007d6b4766cba42eda63007 | 3rd view controller
+dev | [**4d7dc9**][4d7dc9]2a5749290b980787ab354025316cf442f2 | 8.4.2 all codes done
+dev | [8281aa][8281aa]190c9226239796a1b9e7d09c81b394ee3e | add bar item button
+dev | [**2292f4**][2292f4]4ffe46eaa1e199e8143e48c8be232b5423 | 8.4.3 all codes done
+dev | [a7a330][a7a330]912733b03c1da82f6673a15f6844eac2e8 | remove margin overhead
+dev | [b8ebf7][b8ebf7]de04123b5bc5ea28cd17d500f091c3700a | heart and detail
+dev | [654bad][654bad]6b99903c5b0c40b13117b1ca4d99625cba | subtitle, value1/2
+dev | [6f75e6][6f75e6]e1288d0c4f10ff9a726681d27250e31391 | unify group clicked func
+dev | [**924130**][924130]75bb5a27239628d9904d748ccb08ca2d38 | 8.4.4 all codes done
+
+[4a9bea]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/4a9bea690ba98e4ed007d6b4766cba42eda63007 "版本差分"
+[4d7dc9]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/4d7dc92a5749290b980787ab354025316cf442f2 "版本差分"
+[8281aa]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/8281aa190c9226239796a1b9e7d09c81b394ee3e "版本差分"
+[2292f4]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/2292f44ffe46eaa1e199e8143e48c8be232b5423 "版本差分"
+[a7a330]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/a7a330912733b03c1da82f6673a15f6844eac2e8 "版本差分"
+[b8ebf7]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/b8ebf7de04123b5bc5ea28cd17d500f091c3700a "版本差分"
+[654bad]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/654bad6b99903c5b0c40b13117b1ca4d99625cba "版本差分"
+[6f75e6]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/6f75e6e1288d0c4f10ff9a726681d27250e31391 "版本差分"
+[924130]:https://github.com/wangxl1029/book01_swift_practice_induction/commit/92413075bb5a27239628d9904d748ccb08ca2d38 "版本差分"
+
+
+
+##### 自定义消息表
+
+- 寄主项目：tabbed app
+- 寄主页面：second view
 
 ### 小贴士
 
@@ -197,22 +223,13 @@ My Note
 
 #### 8.4.4 自定义单元格详解
 
-如下代码汇总小结里的代码
+这个小结的内容分为3块：
 
-##### 代码汇总
+- 代码[**b8ebf7**][b8ebf7]：表项添加心形icon，即，在表项头加:heart:。
+- 代码[**6f75e6**][6f75e6]：表项添加subtitle，并演示了以value1、value2的方式显示subtitle。
+- 代码[**924130**][924130]：完全自定义全新表项，表项效果为气泡消息的样式。即，:speech_balloon:。
 
-+ **代码1**：**a7a330**912733b03c1da82f6673a15f6844eac2e8
-	- **Refactor**: 去掉the first view工具栏顶部的空白，让界面效果更佳。
-+ **代码2**：**b8ebf7**de04123b5bc5ea28cd17d500f091c3700a[/TabbedApp/TabbedApp/FirstViewController.swift](#b8ebf7)
-	- **Refactor**: 小节8.4.4【自定义单元格详解】里的上一节代码改造代码，即，普通控件添加心形图标和高级控件添加detail text。
-+ **代码3**：**654bad**6b99903c5b0c40b13117b1ca4d99625cba
-	- **New feature**: demo the value1 and value2 cell style of UITableView on the section 8.4.4.
-+ **代码4**：**6f75e6**e1288d0c4f10ff9a726681d27250e31391
-	- **Refactor**: 8.4.4小节 合并grouped, value1, value2的action方法。
-
-[b8ebf7]: https://github.com/wangxl1029/book01_swift_practice_induction/blob/b8ebf7de04123b5bc5ea28cd17d500f091c3700a/TabbedApp/TabbedApp/FirstViewController.swift
-
-##### 注意
+##### 摘要
 
 参见**代码汇总**>**代码2**，在原书P354，有如下说明。
 
